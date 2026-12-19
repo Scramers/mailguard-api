@@ -1,0 +1,3 @@
+name = "mailguard-api"
+main = "worker/index.ts"
+compatibility_date = "2026-12-01"
